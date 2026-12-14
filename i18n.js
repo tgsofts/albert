@@ -89,7 +89,32 @@ const I18N = {
     current: "זרם במעגל (I)",
     power: "הספק חשמלי (P)",
     resistanceLabel: "התנגדות (R)",
-    ohmFormula: "חוק אוהם: I = V / R  |  הספק חשמלי: P = V · I = I² · R"
+    ohmFormula: "חוק אוהם: I = V / R  |  הספק חשמלי: P = V · I = I² · R",
+        // Impulse
+    tabImpulse: "מתקף וגרף כוח-זמן",
+    impactVel: "מהירות פגיעה (vᵢ)",
+    contactTime: "משך המגע (Δt)",
+    elasticityCoeff: "מקדם אלסטיות (e)",
+    impulseMag: "גודל המתקף (J)",
+    avgForce: "כוח ממוצע (Fₐᵥg)",
+    peakForce: "כוח שיא (Fₘₐₓ)",
+    impulseFormula: "משפט מתקף-תנע: J = Δp = m(vf - vᵢ) = Fₐᵥg·Δt  |  המתקף = השטח מתחת לגרף F(t)",
+        // Lorentz Force
+    tabLorentz: "כוח לורנץ ושדה מגנטי",
+    chargeType: "סוג מטען (q)",
+    posCharge: "חיובי (+q)",
+    negCharge: "שלילי (-q)",
+    magFieldDir: "כיוון השדה (B)",
+    fieldInto: "פנימה (⊗)",
+    fieldOut: "החוצה (⊙)",
+    entryVel: "מהירות כניסה (v)",
+    magFieldStrength: "עוצמת שדה מגנטי (B)",
+    particleMass: "מסת חלקיק (m)",
+    lorentzForce: "כוח לורנץ (FB)",
+    cyclotronRadius: "רדיוס מסלול (R)",
+    lorentzFormula: "כוח לורנץ: FB = q·v·B  |  רדיוס תנועה מעגלית: R = (m·v) / (|q|·B)"
+
+
 
 
 
@@ -186,6 +211,30 @@ const I18N = {
     power: "Electrical Power (P)",
     resistanceLabel: "Resistance (R)",
     ohmFormula: "Ohm's Law: I = V / R  |  Power: P = V · I = I² · R",
+
+    // Impulse
+    tabImpulse: "Impulse & Force-Time Graph",
+    impactVel: "Impact Velocity (vᵢ)",
+    contactTime: "Contact Time (Δt)",
+    elasticityCoeff: "Restitution (e)",
+    impulseMag: "Impulse (J)",
+    avgForce: "Average Force (Fₐᵥg)",
+    peakForce: "Peak Force (Fₘₐₓ)",
+    impulseFormula: "Impulse-Momentum: J = Δp = m(vf - vᵢ) = Fₐᵥg·Δt  |  Impulse = Area under F(t)",
+        // Lorentz Force
+    tabLorentz: "Lorentz Force & Magnetic Field",
+    chargeType: "Particle Charge (q)",
+    posCharge: "Positive (+q)",
+    negCharge: "Negative (-q)",
+    magFieldDir: "Field Direction (B)",
+    fieldInto: "Into Page (⊗)",
+    fieldOut: "Out of Page (⊙)",
+    entryVel: "Entry Velocity (v)",
+    magFieldStrength: "Magnetic Field (B)",
+    particleMass: "Particle Mass (m)",
+    lorentzForce: "Lorentz Force (FB)",
+    cyclotronRadius: "Orbit Radius (R)",
+    lorentzFormula: "Lorentz Force: FB = q·v·B  |  Cyclotron Radius: R = (m·v) / (|q|·B)"
 
 
 

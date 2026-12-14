@@ -7,7 +7,9 @@
         pendulum: SimPendulum,
         waves: SimWaves,
         orbit: SimOrbit,
-    ohm: SimOhm
+    ohm: SimOhm,
+        impulse: SimImpulse,
+        lorentz: SimLorentz
 
   };
 
@@ -65,7 +67,11 @@
             pendulum: dict.tabPendulum,
             waves: dict.tabWaves,
             orbit: dict.tabOrbit,
-      ohm: dict.tabOhm
+      ohm: dict.tabOhm,
+          impulse: dict.tabImpulse,
+              lorentz: dict.tabLorentz
+
+
 
     };
     simTitle.textContent = titleMap[currentSimKey];
@@ -78,7 +84,11 @@
             pendulum: dict.pendFormula,
             waves: dict.waveFormula,
             orbit: dict.orbitFormula,
-      ohm: dict.ohmFormula
+      ohm: dict.ohmFormula,
+          impulse: dict.impulseFormula,
+              lorentz: dict.lorentzFormula
+
+
     };
     formulaBox.textContent = formulaMap[currentSimKey];
     updatePlayBtn();

@@ -38,5 +38,17 @@ const SIM_PRESETS = {
     { he: "זרם גבוה (קצר כמעט)", en: "High Current", params: { voltage: 24, resistance: 2 } },
     { he: "מעגל ביתי רגיל", en: "Standard Load", params: { voltage: 12, resistance: 12 } },
     { he: "התנגדות גבוהה", en: "High Resistance", params: { voltage: 9, resistance: 27 } }
+  ],
+    impulse: [
+    { he: "קיר בטון קשיח (Δt קצר)", en: "Hard Wall (Short Δt)", params: { mass: 0.5, v0: 14, contactMs: 15, restitution: 0.8 } },
+    { he: "כרית אוויר / מזרון (Δt ארוך)", en: "Airbag Cushion (Long Δt)", params: { mass: 0.5, v0: 14, contactMs: 130, restitution: 0.8 } },
+    { he: "פגיעה פלסטית (נעצר בקיר)", en: "Plastic Stop (e=0)", params: { mass: 1.0, v0: 12, contactMs: 50, restitution: 0 } }
+  ],
+    lorentz: [
+    { he: "פרוטון בשדה פנימה (⊗)", en: "Proton in Field (⊗)", params: { chargeSign: 1, bDir: 1, v: 6, B: 0.45, mass: 1 } },
+    { he: "אלקטרון (היפוך כיוון)", en: "Electron (Reversed)", params: { chargeSign: -1, bDir: 1, v: 6, B: 0.45, mass: 1 } },
+    { he: "חלקיק אלפא כבד (R גדול)", en: "Heavy Alpha Particle", params: { chargeSign: 1, bDir: -1, v: 7, B: 0.3, mass: 4 } }
   ]
+
+
 };
