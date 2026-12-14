@@ -2,7 +2,9 @@
   const SIMS = {
     projectile: SimProjectile,
     incline: SimIncline,
-    optics: SimOptics
+    optics: SimOptics,
+        collisions: SimCollisions
+
   };
 
   let currentLang = "he";
@@ -52,14 +54,17 @@
     const titleMap = {
       projectile: dict.tabProjectile,
       incline: dict.tabIncline,
-      optics: dict.tabOptics
+      optics: dict.tabOptics,
+            collisions: dict.tabCollisions
+
     };
     simTitle.textContent = titleMap[currentSimKey];
 
     const formulaMap = {
       projectile: dict.projFormula,
       incline: dict.incFormula,
-      optics: dict.optFormula
+      optics: dict.optFormula,
+            collisions: dict.collFormula
     };
     formulaBox.textContent = formulaMap[currentSimKey];
     updatePlayBtn();

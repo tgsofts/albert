@@ -41,7 +41,20 @@ const I18N = {
     realInv: "ממשית והפוכה",
     virtUp: "מדומה וישרה",
     atInfinity: "באינסוף (אין דמות)",
-    optFormula: "נוסחת העדשות: 1/f = 1/u + 1/v  |  M = -v/u"
+    optFormula: "נוסחת העדשות: 1/f = 1/u + 1/v  |  M = -v/u",
+    tabCollisions: "התנגשויות ותנע",
+    collType: "סוג התנגשות",
+    elastic: "אלסטית לחלוטין",
+    inelastic: "פלסטית (נדבקות)",
+    mass1: "מסת עגלה 1 (m₁)",
+    vel1: "מהירות 1 (v₁)",
+    mass2: "מסת עגלה 2 (m₂)",
+    vel2: "מהירות 2 (v₂)",
+    totalMomentum: "תנע כולל (P)",
+    ekBefore: "אנרגיה לפני (Ek₁)",
+    ekAfter: "אנרגיה אחרי (Ek₂)",
+    collFormula: "שימור תנע: m₁v₁ + m₂v₂ = m₁u₁ + m₂u₂"
+
   },
   en: {
     subtitle: "Physics Lab",
@@ -85,6 +98,19 @@ const I18N = {
     realInv: "Real & Inverted",
     virtUp: "Virtual & Upright",
     atInfinity: "At Infinity",
-    optFormula: "Thin Lens Eq: 1/f = 1/u + 1/v  |  M = -v/u"
+    optFormula: "Thin Lens Eq: 1/f = 1/u + 1/v  |  M = -v/u",
+        tabCollisions: "Collisions & Momentum",
+    collType: "Collision Type",
+    elastic: "Elastic",
+    inelastic: "Inelastic (Stick)",
+    mass1: "Cart 1 Mass (m₁)",
+    vel1: "Velocity 1 (v₁)",
+    mass2: "Cart 2 Mass (m₂)",
+    vel2: "Velocity 2 (v₂)",
+    totalMomentum: "Total Momentum (P)",
+    ekBefore: "Kinetic Energy Before",
+    ekAfter: "Kinetic Energy After",
+    collFormula: "Momentum Conservation: m₁v₁ + m₂v₂ = m₁u₁ + m₂u₂"
+
   }
 };
