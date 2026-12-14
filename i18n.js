@@ -53,7 +53,15 @@ const I18N = {
     totalMomentum: "תנע כולל (P)",
     ekBefore: "אנרגיה לפני (Ek₁)",
     ekAfter: "אנרגיה אחרי (Ek₂)",
-    collFormula: "שימור תנע: m₁v₁ + m₂v₂ = m₁u₁ + m₂u₂"
+    collFormula: "שימור תנע: m₁v₁ + m₂v₂ = m₁u₁ + m₂u₂",
+        tabPendulum: "מטוטלת פשוטה",
+    pendLength: "אורך החוט (L)",
+    pendAngle: "זווית התחלתית (θ₀)",
+    period: "זמן מחזור (T)",
+    frequency: "תדירות (f)",
+    maxVel: "מהירות מקסימלית (vₘₐₓ)",
+    pendFormula: "זמן מחזור (זוויות קטנות): T = 2π·√(L/g)  |  f = 1/T",
+
 
   },
   en: {
@@ -110,7 +118,15 @@ const I18N = {
     totalMomentum: "Total Momentum (P)",
     ekBefore: "Kinetic Energy Before",
     ekAfter: "Kinetic Energy After",
-    collFormula: "Momentum Conservation: m₁v₁ + m₂v₂ = m₁u₁ + m₂u₂"
+    collFormula: "Momentum Conservation: m₁v₁ + m₂v₂ = m₁u₁ + m₂u₂",
+        tabPendulum: "Simple Pendulum",
+    pendLength: "String Length (L)",
+    pendAngle: "Initial Angle (θ₀)",
+    period: "Period (T)",
+    frequency: "Frequency (f)",
+    maxVel: "Max Velocity (vₘₐₓ)",
+    pendFormula: "Period (small angles): T = 2π·√(L/g)  |  f = 1/T",
+
 
   }
 };

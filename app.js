@@ -3,7 +3,8 @@
     projectile: SimProjectile,
     incline: SimIncline,
     optics: SimOptics,
-        collisions: SimCollisions
+        collisions: SimCollisions,
+        pendulum: SimPendulum
 
   };
 
@@ -55,7 +56,8 @@
       projectile: dict.tabProjectile,
       incline: dict.tabIncline,
       optics: dict.tabOptics,
-            collisions: dict.tabCollisions
+            collisions: dict.tabCollisions,
+            pendulum: dict.tabPendulum
 
     };
     simTitle.textContent = titleMap[currentSimKey];
@@ -64,7 +66,8 @@
       projectile: dict.projFormula,
       incline: dict.incFormula,
       optics: dict.optFormula,
-            collisions: dict.collFormula
+            collisions: dict.collFormula,
+            pendulum: dict.pendFormula
     };
     formulaBox.textContent = formulaMap[currentSimKey];
     updatePlayBtn();

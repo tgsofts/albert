@@ -96,6 +96,10 @@ button:active { transform: scale(0.96); }
 .tab-dot.blue { background: var(--blue); }
 .tab-dot.green { background: var(--green); }
 .tab-dot.purple { background: var(--purple); }
+.tab-dot.orange { background: #ff642e; }
+.tab-dot.pink { background: #ff5ac4; }
+
+
 
 .workspace {
   display: grid;
