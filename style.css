@@ -98,6 +98,9 @@ button:active { transform: scale(0.96); }
 .tab-dot.purple { background: var(--purple); }
 .tab-dot.orange { background: #ff642e; }
 .tab-dot.pink { background: #ff5ac4; }
+.tab-dot.cyan { background: #00b8d9; }
+.tab-dot.indigo { background: #579bfc; }
+.tab-dot.red { background: #e2445c; }
 
 
 

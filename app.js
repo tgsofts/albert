@@ -4,7 +4,10 @@
     incline: SimIncline,
     optics: SimOptics,
         collisions: SimCollisions,
-        pendulum: SimPendulum
+        pendulum: SimPendulum,
+        waves: SimWaves,
+        orbit: SimOrbit,
+    ohm: SimOhm
 
   };
 
@@ -57,7 +60,10 @@
       incline: dict.tabIncline,
       optics: dict.tabOptics,
             collisions: dict.tabCollisions,
-            pendulum: dict.tabPendulum
+            pendulum: dict.tabPendulum,
+            waves: dict.tabWaves,
+            orbit: dict.tabOrbit,
+      ohm: dict.tabOhm
 
     };
     simTitle.textContent = titleMap[currentSimKey];
@@ -67,7 +73,10 @@
       incline: dict.incFormula,
       optics: dict.optFormula,
             collisions: dict.collFormula,
-            pendulum: dict.pendFormula
+            pendulum: dict.pendFormula,
+            waves: dict.waveFormula,
+            orbit: dict.orbitFormula,
+      ohm: dict.ohmFormula
     };
     formulaBox.textContent = formulaMap[currentSimKey];
     updatePlayBtn();

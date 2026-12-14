@@ -61,6 +61,37 @@ const I18N = {
     frequency: "תדירות (f)",
     maxVel: "מהירות מקסימלית (vₘₐₓ)",
     pendFormula: "זמן מחזור (זוויות קטנות): T = 2π·√(L/g)  |  f = 1/T",
+        tabWaves: "גלים והתאבכות",
+    waveViewMode: "תצוגת גלים",
+    waveSuper: "גל שקול (סופרפוזיציה)",
+    waveComp: "שני גלים נפרדים",
+    waveFreq: "תדירות (f)",
+    wavelength: "אורך גל (λ)",
+    amp1: "משרעת גל 1 (A₁)",
+    amp2: "משרעת גל 2 (A₂)",
+    phaseDiff: "הפרש פאזה (Δφ)",
+    waveSpeed: "מהירות הגל (v)",
+    resAmp: "משרעת שקולה (A)",
+    waveFormula: "מהירות גל: v = λ·f  |  התאבכות בונה: Δφ = 0°  |  התאבכות הורסת: Δφ = 180°",
+        // Orbit
+    tabOrbit: "כבידה ותנועה מעגלית",
+    planetMass: "מסת כוכב הלכת (M)",
+    orbitRadius: "רדיוס מסלול (r)",
+    simSpeed: "מהירות תצוגה",
+    orbitalVel: "מהירות מסלולית (v)",
+    centripetalAcc: "תאוצה צנטריפטלית (aᶜ)",
+    orbitPeriod: "זמן הקפה (T)",
+    orbitFormula: "מהירות לוויין: v = √(G·M / r)  |  תאוצה צנטריפטלית: aᶜ = v² / r",
+    // Ohm's Law
+    tabOhm: "חוק אוהם ומעגלים",
+    voltage: "מתח סוללה (V)",
+    resistance: "התנגדות הנגד (R)",
+    current: "זרם במעגל (I)",
+    power: "הספק חשמלי (P)",
+    resistanceLabel: "התנגדות (R)",
+    ohmFormula: "חוק אוהם: I = V / R  |  הספק חשמלי: P = V · I = I² · R"
+
+
 
 
   },
@@ -126,6 +157,37 @@ const I18N = {
     frequency: "Frequency (f)",
     maxVel: "Max Velocity (vₘₐₓ)",
     pendFormula: "Period (small angles): T = 2π·√(L/g)  |  f = 1/T",
+        tabWaves: "Waves & Interference",
+    waveViewMode: "Display Mode",
+    waveSuper: "Superposition (Resultant)",
+    waveComp: "Separate Waves",
+    waveFreq: "Frequency (f)",
+    wavelength: "Wavelength (λ)",
+    amp1: "Wave 1 Amplitude (A₁)",
+    amp2: "Wave 2 Amplitude (A₂)",
+    phaseDiff: "Phase Difference (Δφ)",
+    waveSpeed: "Wave Speed (v)",
+    resAmp: "Resultant Amp (A)",
+    waveFormula: "Wave Speed: v = λ·f  |  Constructive: Δφ = 0°  |  Destructive: Δφ = 180°",
+        // Orbit
+    tabOrbit: "Gravity & Circular Motion",
+    planetMass: "Planet Mass (M)",
+    orbitRadius: "Orbit Radius (r)",
+    simSpeed: "Playback Speed",
+    orbitalVel: "Orbital Velocity (v)",
+    centripetalAcc: "Centripetal Accel (aᶜ)",
+    orbitPeriod: "Orbital Period (T)",
+    orbitFormula: "Orbital Speed: v = √(G·M / r)  |  Centripetal Accel: aᶜ = v² / r",
+    // Ohm's Law
+    tabOhm: "Ohm's Law & Circuits",
+    voltage: "Battery Voltage (V)",
+    resistance: "Resistance (R)",
+    current: "Circuit Current (I)",
+    power: "Electrical Power (P)",
+    resistanceLabel: "Resistance (R)",
+    ohmFormula: "Ohm's Law: I = V / R  |  Power: P = V · I = I² · R",
+
+
 
 
   }
