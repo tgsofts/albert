@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>albert — מעבדת פיזיקה אינטראקטיבית</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <span class="brand-name">albert</span>
+      <span class="brand-badge" data-i18n="subtitle">Physics Lab</span>
+    </div>
+
+    <div class="top-actions">
+      <button id="btn-sound" class="icon-btn" title="Sound" aria-label="Toggle Sound">
+        🔊
+      </button>
+      <button id="btn-lang" class="pill-btn">
+        English
+      </button>
+      <button id="btn-share" class="primary-btn">
+        <span data-i18n="shareBtn">שלח לחבר</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs" id="sim-tabs">
+      <button class="tab active" data-sim="projectile" data-color="blue">
+        <span class="tab-dot blue"></span>
+        <span data-i18n="tabProjectile">זריקה משופעת</span>
+      </button>
+      <button class="tab" data-sim="incline" data-color="green">
+        <span class="tab-dot green"></span>
+        <span data-i18n="tabIncline">מישור משופע</span>
+      </button>
+      <button class="tab" data-sim="optics" data-color="purple">
+        <span class="tab-dot purple"></span>
+        <span data-i18n="tabOptics">אופטיקה ועדשות</span>
+      </button>
+    </nav>
+
+    <section class="workspace">
+      <div class="card canvas-card">
+        <div class="card-header">
+          <h2 id="sim-title" data-i18n="tabProjectile">זריקה משופעת</h2>
+          <div class="sim-controls-top">
+            <button id="btn-play" class="action-btn play" data-i18n="btnPlay">▶ הפעל</button>
+            <button id="btn-reset" class="action-btn reset" data-i18n="btnReset">↺ איפוס</button>
+          </div>
+        </div>
+        <div class="canvas-wrapper">
+          <canvas id="sim-canvas" width="800" height="440"></canvas>
+        </div>
+        <div class="metrics-bar" id="metrics-bar"></div>
+      </div>
+
+      <aside class="card controls-card">
+        <div class="card-header">
+          <h3 data-i18n="paramsTitle">פרמטרים לניסוי</h3>
+        </div>
+        <div id="controls-panel" class="controls-list"></div>
+        <div class="formula-box" id="formula-box"></div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <footer class="footer">
+    <span><strong>tgsofts</strong></span>
+    <span class="sep">•</span>
+    <a href="tel:0525914007">0525914007</a>
+    <span class="sep">•</span>
+    <a href="mailto:tziongvili@gmail.com">tziongvili@gmail.com</a>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="sound.js"></script>
+  <script src="sim-projectile.js"></script>
+  <script src="sim-incline.js"></script>
+  <script src="sim-optics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
