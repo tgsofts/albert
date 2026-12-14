@@ -18,6 +18,8 @@
   const canvas = document.getElementById("sim-canvas");
   const ctx = canvas.getContext("2d");
   const controlsPanel = document.getElementById("controls-panel");
+    const presetsBar = document.getElementById("presets-bar");
+
   const metricsBar = document.getElementById("metrics-bar");
   const formulaBox = document.getElementById("formula-box");
   const simTitle = document.getElementById("sim-title");
@@ -160,15 +162,21 @@
       .join("");
   }
 
-  function switchTab(simKey) {
+    function switchTab(simKey) {
     currentSimKey = simKey;
     document.querySelectorAll(".tab").forEach((t) => {
-      t.classList.toggle("active", t.dataset.sim === simKey);
+      const isActive = t.dataset.sim === simKey;
+      t.classList.toggle("active", isActive);
+      if (isActive) {
+        t.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
     });
     applyLanguage();
+    renderPresets();
     renderControls();
     renderMetrics();
   }
+
 
   // אירועים
   document.getElementById("sim-tabs").addEventListener("click", (e) => {
@@ -229,6 +237,29 @@
     toast.classList.add("show");
     setTimeout(() => toast.classList.remove("show"), 2600);
   }
+
+    function renderPresets() {
+    const list = SIM_PRESETS[currentSimKey] || [];
+    const sim = SIMS[currentSimKey];
+    presetsBar.innerHTML = "";
+
+    list.forEach((preset) => {
+      const btn = document.createElement("button");
+      btn.className = "preset-chip";
+      btn.textContent = preset[currentLang];
+      btn.onclick = () => {
+        SoundFX.chime();
+        Object.entries(preset.params).forEach(([k, v]) => {
+          sim.setParam(k, v);
+        });
+        updatePlayBtn();
+        renderControls();
+        renderMetrics();
+      };
+      presetsBar.appendChild(btn);
+    });
+  }
+
 
   function loop(now) {
     const dt = Math.min((now - lastFrame) / 1000, 0.05);
